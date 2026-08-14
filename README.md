@@ -17,7 +17,7 @@
 
 ## About Me
 
-I am a backend-focused full-stack developer. I have more than 5 years of experience building web applications and systems.
+I am a backend-focused full-stack developer.
 
 I mainly work with **.NET Core** and **Node.js** to build fast, secure, and scalable backend services. I like writing clean code and creating strong APIs that work well with frontend apps.
 
