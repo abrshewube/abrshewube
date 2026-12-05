@@ -148,14 +148,6 @@ Alongside engineering, I've trained developers and refugee communities in the **
 
 ---
 
-## Education
-
-**Unity University** — BSc in Computer Science · CGPA: 3.96/4.00
-
-**Languages:** English (professional working proficiency) · Amharic (native)
-
----
-
 <div align="center">
 
 ## Let's Connect
