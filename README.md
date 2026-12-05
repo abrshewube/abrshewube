@@ -1,10 +1,14 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2000&pause=1000&color=00D9FF&center=true&vCenter=true&width=900&lines=Abrham+;Backend+Heavy+Full+Stack+Developer;.NET+Core+%7C+Node.js)
+<img src="profile-photo.svg" width="180" alt="Abrham Gobezie" />
 
+<br/>
 
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2200&pause=900&color=00D9FF&center=true&vCenter=true&width=900&lines=Abrham+Gobezie;Backend-Heavy+Full+Stack+Developer;.NET+Core+%7C+Node.js+%7C+React;Crafting+Scalable+Systems+%E2%9C%A8)
 
-**Building scalable systems and amazing applications**
+<em>Backend engineer at heart, full-stack by craft — building software that is as reliable as it is elegant.</em>
+
+<br/>
 
 [![Email](https://img.shields.io/badge/Email-abrhamwube1@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abrhamwube1@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abrham-gobezie-148a12247/)
@@ -13,24 +17,44 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=90&section=header" width="100%"/>
 
-## About Me
+## ✦ About Me
 
-I am a backend-focused full-stack developer.
+I am a **backend-focused full-stack developer** who believes great software is equal parts engineering discipline and craftsmanship.
 
-I mainly work with **.NET Core** and **Node.js** to build fast, secure, and scalable backend services. I like writing clean code and creating strong APIs that work well with frontend apps.
+My foundation is built on **.NET Core** and **Node.js** — designing fast, secure, and scalable services, with clean architecture and APIs that are a pleasure for other developers to consume.
 
-On the frontend side, I use **React** and **Angular** to build modern and user-friendly interfaces. I enjoy turning ideas into real products that people can use.
+On the frontend, I shape that engineering into experiences people actually enjoy using, with **React** and **Angular**.
 
-I always try to learn new technologies and improve my skills. I love solving problems, working on real projects, and building software that makes life easier.
+What drives me is the pursuit of the well-made: readable code, resilient systems, and products that quietly make someone's life a little easier.
 
----
+> *"Simplicity is the ultimate sophistication — the best systems are the ones you barely notice."*
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%"/>
 
 <div align="center">
 
+### 📊 GitHub Activity
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=abrshewube&theme=radical&hide_border=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abrshewube&theme=radical&hide_border=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true" width="100%"/>
+
+</div>
+
+<table align="center">
+<tr>
+<td>
+<img src="https://github-readme-stats.vercel.app/api?username=abrshewube&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=c9d1d9" width="100%"/>
+</td>
+<td>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abrshewube&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=c9d1d9" width="100%"/>
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=abrshewube&theme=radical&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF)
 
 </div>
 
@@ -42,7 +66,7 @@ I always try to learn new technologies and improve my skills. I love solving pro
 
 </div>
 
-### <div align="center">💻 **Languages**</div>
+### <div align="center">💻 Languages</div>
 
 <div align="center">
 
@@ -54,7 +78,7 @@ I always try to learn new technologies and improve my skills. I love solving pro
 
 </div>
 
-### <div align="center">⚙️ **Backend**</div>
+### <div align="center">⚙️ Backend</div>
 
 <div align="center">
 
@@ -64,7 +88,7 @@ I always try to learn new technologies and improve my skills. I love solving pro
 
 </div>
 
-### <div align="center">🎨 **Frontend**</div>
+### <div align="center">🎨 Frontend</div>
 
 <div align="center">
 
@@ -73,7 +97,7 @@ I always try to learn new technologies and improve my skills. I love solving pro
 
 </div>
 
-### <div align="center">🗄️ **Databases**</div>
+### <div align="center">🗄️ Databases</div>
 
 <div align="center">
 
@@ -85,7 +109,7 @@ I always try to learn new technologies and improve my skills. I love solving pro
 
 </div>
 
-### <div align="center">☁️ **Cloud & DevOps**</div>
+### <div align="center">☁️ Cloud & DevOps</div>
 
 <div align="center">
 
@@ -96,7 +120,7 @@ I always try to learn new technologies and improve my skills. I love solving pro
 
 </div>
 
-### <div align="center">🧠 **AI & ML**</div>
+### <div align="center">🧠 AI & ML</div>
 
 <div align="center">
 
@@ -107,7 +131,7 @@ I always try to learn new technologies and improve my skills. I love solving pro
 
 </div>
 
-### <div align="center">🔧 **Tools**</div>
+### <div align="center">🔧 Tools</div>
 
 <div align="center">
 
@@ -124,47 +148,49 @@ I always try to learn new technologies and improve my skills. I love solving pro
 
 ## 💼 What I Do
 
-</div>
+<table>
+<tr>
+<td align="center" width="25%">
 
-<div align="center">
+🏗️<br/>**Backend Systems**<br/><sub>APIs & Microservices</sub>
 
-| 🏗️ | 🎯 | 🧠 | ☁️ |
-|:---:|:---:|:---:|:---:|
-| **Backend Systems** | **Full Web Apps** | **AI Integration** | **Cloud Deployment** |
-| APIs & Microservices | React & Angular | LLMs & RAG | AWS & DigitalOcean |
+</td>
+<td align="center" width="25%">
 
-</div>
+🎯<br/>**Full Web Apps**<br/><sub>React & Angular</sub>
 
+</td>
+<td align="center" width="25%">
 
+🧠<br/>**AI Integration**<br/><sub>LLMs & RAG</sub>
 
+</td>
+<td align="center" width="25%">
 
+☁️<br/>**Cloud Deployment**<br/><sub>AWS & DigitalOcean</sub>
 
----
-
-<div align="center">
-
-## Let's Connect!
-
-</div>
-
-<div align="center">
-
-**Feel free to reach out if you want to collaborate or discuss tech!**
-
+</td>
+</tr>
+</table>
 
 </div>
 
 ---
 
+<div align="center">
 
+## 🤝 Let's Connect
 
+**Open to collaboration, interesting problems, and good conversations about tech.**
 
+[![Email](https://img.shields.io/badge/Email-abrhamwube1@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abrhamwube1@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abrham-gobezie-148a12247/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abrshewube)
 
+<br/>
 
+![Profile Views](https://komarev.com/ghpvc/?username=abrshewube&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS)
 
+</div>
 
-
-
-
-
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=90&section=footer" width="100%"/>
